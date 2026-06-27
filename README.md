@@ -1,5 +1,5 @@
 ## Hi there 👋
-my name is Ajiboro, i am exploring development in the next 3 month or 6 month to see how far i can go
+my name is Ajiboro, i am exploring development in the next 3 month or 6 month to see how far i can go possibly ti a place where i am one if the best in the field by Gods grace.
 <!--
 **Ajiboro1/Ajiboro1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
